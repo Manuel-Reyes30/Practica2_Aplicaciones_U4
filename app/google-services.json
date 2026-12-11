@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "370635867770",
+    "firebase_url": "https://tarea-aplicaciones-default-rtdb.firebaseio.com",
+    "project_id": "tarea-aplicaciones",
+    "storage_bucket": "tarea-aplicaciones.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:370635867770:android:4463405823e7b7056d1dc3",
+        "android_client_info": {
+          "package_name": "com.example.tarea_aplicaciones"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA0lwDhMYXhqMiaLS0c78KEXzupgDQRtJM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
